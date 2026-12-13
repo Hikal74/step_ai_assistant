@@ -1,0 +1,21 @@
+# Секреты — никогда не публикуем
+.env
+
+# Персональные данные и журналы
+user.json
+log_speech.txt
+notes.txt
+wake_report.csv
+stt_results.csv
+
+# Записи голоса (по желанию можно хранить локально)
+audio/*.wav
+audio/experiment/*.wav
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/

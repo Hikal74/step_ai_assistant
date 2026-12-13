@@ -1,0 +1,5 @@
+file;condition;expected
+quiet_01.wav;тихо;аида который час
+quiet_02.wav;тихо;аида который час
+noise_01.wav;шум;аида который час
+noise_02.wav;шум;аида который час

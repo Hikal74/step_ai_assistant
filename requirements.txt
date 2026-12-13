@@ -1,0 +1,6 @@
+requests>=2.31
+python-dotenv>=1.0
+SpeechRecognition>=3.10
+# PyAudio нужен только для микрофона. Если не ставится — работай с WAV-файлами.
+# Windows/macOS: pip install pyaudio   (macOS: сначала brew install portaudio)
+# Linux: sudo apt install portaudio19-dev && pip install pyaudio
